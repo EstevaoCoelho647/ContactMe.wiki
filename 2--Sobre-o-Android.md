@@ -12,8 +12,7 @@
 * 25 dólares uma única vez para publicar seus aplicativos.
 
 ## Versões
-![usabilidade](https://i2.wp.com/xq55.com/wp-content/uploads/2017/08/Android-Names.png?resize=800%2C652&ssl=1)
-
+![Version](https://www.knowurcodes.com/uploads/2017/07/android_versions.jpg)
 *Reparem que as as versões do android tem nomes de doces e estão em ordem alfabética
 
 ## Versões vs uso   
